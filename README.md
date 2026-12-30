@@ -1,46 +1,55 @@
-<h1 align="center">Hi :wave:, I'm Smit Joshi</h1>
-<h3 align="center">SDE 1 @ Odoo | Full Stack Developer from India</h3>
-<img align="right" alt="coding" width="400" src="./svgs/coding.gif">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Smit Joshi, software developer at Odoo, working on accounting. AI reads, rules check, people decide.">
+</picture>
 
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=smitzo&label=Profile%20views&color=0e75b6&style=flat" alt="smitzo" /> 
-</p>
+I work on accounting and invoicing at [Odoo](https://www.odoo.com), where I turn each country's tax and e-invoicing rules into features. In my own projects I build backend systems that use AI to read messy input, plain code to check it, and a person to decide when the answer isn't certain.
 
-- :briefcase: Currently: **Software Developer 1 @ [Odoo](https://www.odoo.com/)**
-- :mailbox: Reach me at **joshismit2812@gmail.com**
-- :page_facing_up: My [Open-source contributions](https://github.com/smjo-odoo)
+**[Portfolio](https://smit-portfolio-kappa.vercel.app)** · **[Blog](https://smit-portfolio-kappa.vercel.app/blogs)** · **[LinkedIn](https://www.linkedin.com/in/smit-joshi-ab1062224/)** · **[X](https://x.com/smitjoshi28)** · **[joshismit2812@gmail.com](mailto:joshismit2812@gmail.com)**
 
-<h3 align="left">Connect With Me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/smit-joshi-ab1062224/" target="blank">
-    <img align="center" src="./svgs/linkedin.svg" alt="LinkedIn" height="30" width="40"/>
-  </a>
-  <a href="https://x.com/smitjoshi28" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/x.svg" alt="X" width="40" height="40" />
-  </a>
+## Projects
 
-</p>
+**[FreightFlow AI](https://github.com/smitzo/Finance_Agent)** · [live demo](https://freightflow-ai-steel.vercel.app)<br>
+Audits freight bills against the contract, shipment and proof of delivery. Clean bills are approved, wrong ones disputed, and uncertain ones wait for a manager, even across a restart.<br>
+<sub>Python, FastAPI, LangGraph, Celery, PostgreSQL, React</sub>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
+**[Mediclaim OS](https://github.com/smitzo/Mediclaim-OS)** · [live demo](https://mediclaim-os.vercel.app)<br>
+Turns medical claim PDFs into checked records and links each value to the page it came from. If the AI model is unavailable, text rules take over and the claim goes to review.<br>
+<sub>Python, FastAPI, LangGraph, Celery, PostgreSQL</sub>
 
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="./svgs/node.svg" alt="nodejs" width="40" height="40"/> </a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="./svgs/react.svg" alt="react" width="40" height="40"/> </a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="./svgs/mongodb.svg" alt="mongodb" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="./svgs/git.svg" alt="git" width="40" height="40"/> </a>
-<a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="./svgs/flask.svg" width="50" height="50"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="./svgs/mysql.svg" alt="mysql" width="40" height="40"/> </a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="./svgs/postgres.svg" alt="postgresql" width="40" height="40"/> </a>
-<a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="./svgs/redux.svg" alt="redux" width="40" height="40"/> </a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="./svgs/tailwind.svg" alt="tailwind" width="40" height="40"/> </a>
-<a href="https://www.odoo.com/documentation/18.0/developer/reference/frontend/framework_overview.html" target="_blank" rel="noreferrer"> <img src="./svgs/odoo_logo.png" alt="Odoo" height="40"/> </a>
-<a href="https://www.odoo.com/documentation/18.0/developer/tutorials/discover_js_framework/01_owl_components.html" target="_blank" rel="noreferrer"> <img src="./svgs/owl_logo.png" alt="Owl" height="40"/> </a>
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="./svgs/bootstrap.svg" alt="bootstrap" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="./svgs/js.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="./svgs/css.svg" alt="css3" width="40" height="40"/> </a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="./svgs/java.svg" alt="java" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="./svgs/python.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="./svgs/c.svg" alt="c" width="40" height="40"/> </a>
+**[SwiftRoute](https://github.com/smitzo/SwiftRoute)** · [live demo](https://swiftroutedep.vercel.app)<br>
+Catches deliveries that will fail before the van leaves, by reading customer replies in English or Hinglish and checking them against the route. Tested on 24 hand-labelled replies, with the misses published.<br>
+<sub>Python, FastAPI, PostgreSQL, React, TypeScript</sub>
 
+**[DataBoom](https://github.com/smitzo/DataBoom)** · in progress<br>
+Generates realistic test data from a PostgreSQL schema, with every foreign key valid and every run repeatable from a seed.<br>
+<sub>Python, FastAPI, PostgreSQL, Next.js</sub>
 
-</p>
+**[Memory pool allocator](https://github.com/smitzo/memory-pool-allocator)**<br>
+A fixed-block allocator where allocating and freeing are both O(1), because the free list lives inside the free blocks.<br>
+<sub>C++17, CMake</sub>
+
+## Open source at Odoo
+
+I contribute as [@smjo-odoo](https://github.com/smjo-odoo). Some of my merged work:
+
+| Area | Change |
+| :-- | :-- |
+| Greece | [E-invoicing for government customers](https://github.com/odoo/odoo/pull/248130) over the Peppol network |
+| India | [Stored request data](https://github.com/odoo/odoo/pull/241704) for every e-invoice and e-Way Bill |
+| European Union | [A button to create tax mappings](https://github.com/odoo/odoo/pull/211161) for One Stop Shop VAT |
+| Indonesia | [Clearer QRIS payment settings](https://github.com/odoo/odoo/pull/285592) |
+| All countries | [Stopped tax groups being deleted while in use](https://github.com/odoo/odoo/pull/245243), with a [faster usage check](https://github.com/odoo/odoo/commit/96ffb1f98b) |
+
+In review: [trusted timestamps for accounting documents](https://github.com/odoo/odoo/pull/306994) in Japan.
+
+## Writing
+
+- [The Life of an Odoo Pull Request](https://smit-portfolio-kappa.vercel.app/blogs/life-of-an-odoo-pull-request)
+- [Why Odoo Never Merges a Pull Request Directly](https://smit-portfolio-kappa.vercel.app/blogs/why-odoo-never-merges-directly)
+
+## Tools I use
+
+**Backend:** Python, Odoo, FastAPI, Django, Node.js, PostgreSQL, Redis, Celery<br>
+**Frontend:** TypeScript, JavaScript, React, Next.js, Owl, Tailwind CSS<br>
+**Also:** C++, Docker, Git
